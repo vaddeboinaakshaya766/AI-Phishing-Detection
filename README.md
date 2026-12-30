@@ -1,4 +1,7 @@
 # AI-Based Phishing Email Detection System
+## Demo
+
+https://github.com/user-attachments/assets/ec6b27a3-b311-406c-b6fd-e062e5efd4f8
 
 A full-stack starter for email, URL, and attachment triage. The backend is FastAPI with SQLite scan history; the frontend is React + Vite.
 
