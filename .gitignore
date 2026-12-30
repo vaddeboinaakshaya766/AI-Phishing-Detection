@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.db
+.venv/
+node_modules/
+dist/
+backend/app/email_model.joblib
+.env
+
+.venv/
+node_modules/
+dist/
+__pycache__/
+.env
+*.db
+*.mp4
